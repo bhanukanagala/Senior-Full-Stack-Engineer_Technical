@@ -1,1 +1,15 @@
-mnj
+Example: Banking Transaction Dashboard
+
+Include:
+- Total transaction count.
+- Monthly transaction volume.
+- Completed versus failed transactions.
+- Transaction amount by account type.
+- Monthly trends.
+- Date and account-type filters.
+How to explain it during the interview:
+
+"I worked with SQL queries and stored procedures to retrieve and transform application data for reporting purposes. 
+I created reports that displayed transaction summaries, monthly trends, and operational information. 
+I also validated the report results against the underlying database to make sure the numbers were accurate. 
+In addition to this, I worked with report parameters, filtering, grouping, and aggregations to make reports easier for business users to understand."
