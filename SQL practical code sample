@@ -1,0 +1,18 @@
+SELECT
+    DATE_TRUNC('month', t.transaction_date) AS report_month,
+    a.account_type,
+    COUNT(t.transaction_id) AS total_transactions,
+    SUM(t.amount) AS total_amount,
+    AVG(t.amount) AS average_amount
+FROM transactions t
+INNER JOIN accounts a
+    ON t.account_id = a.account_id
+WHERE t.transaction_date >= :start_date
+  AND t.transaction_date < :end_date
+  AND t.status = 'COMPLETED'
+GROUP BY
+    DATE_TRUNC('month', t.transaction_date),
+    a.account_type
+ORDER BY
+    report_month,
+    a.account_type;
