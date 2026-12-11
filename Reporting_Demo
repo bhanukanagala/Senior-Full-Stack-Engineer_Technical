@@ -7,7 +7,6 @@ Include:
 - Transaction amount by account type.
 - Monthly trends.
 - Date and account-type filters.
-How to explain it during the interview:
 
 "I worked with SQL queries and stored procedures to retrieve and transform application data for reporting purposes. 
 I created reports that displayed transaction summaries, monthly trends, and operational information. 
